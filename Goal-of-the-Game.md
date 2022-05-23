@@ -1,0 +1,5 @@
+## What is the goal of Mncrft as a project?
+Mncrft is just a little game that I had the idea of one day. After a few days of looking over the plans, tweaking a few things here and there, I started work on it and Mncrft was born. Mncrft is a Minecraft fan game, taking most of what makes Minecraft what it is and boiling it down to it's barest necessities, with a few other features thrown in to make it more fun than just punching trees, killing zombies, and dying.
+
+## What is the goal of Mncrft in-game?
+The in-game goal of Mncrft is to survive long enough to create a giant city, with a population of everybody, that can withstand a tornado of zombies without getting decimated. Of course, this would be a monumental task when taking it on alone and starting out with nothing. Unfortunately, as the game stands now it's pretty easy to gather resources to create a few houses, place down torches every few nights to keep zombies at bay, and practically live forever. The planned Hardcore mode aims to fix this for players who want more of a challenge.
